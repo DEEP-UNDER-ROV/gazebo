@@ -385,7 +385,7 @@
       <fluid_density>1000.0</fluid_density>
       <propeller_diameter>0.1</propeller_diameter>
       <velocity_control>true</velocity_control>
-      <use_angvel_cmd>False</use_angvel_cmd>
+      <use_angvel_cmd>False</use_angvel_cmd> 
     </plugin>
 
     <plugin

@@ -27,14 +27,14 @@
         name="gz::sim::systems::Buoyancy">
       <!-- Fluid density is 1 (air) above 0 and 1000 (water) below 0 -->
       <graded_buoyancy>
-        <default_density>1000</default_density>
+        <default_density>1025</default_density>
         <density_change>
           <above_depth>0</above_depth>
           <density>1</density>
         </density_change>
       </graded_buoyancy>
       <!-- Enable by model name -->
-      <enable>bluerov2</enable>
+      <enable>udin_rov</enable>
     </plugin>
 
     <include>
@@ -47,7 +47,7 @@
     </include>
 
     <include>
-      <uri>model://bluerov2</uri>
+      <uri>model://udin_rov</uri>
       <pose>0 0 -2 0 0 0</pose>
     </include>
 
