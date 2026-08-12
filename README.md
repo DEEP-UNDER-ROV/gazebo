@@ -81,17 +81,17 @@ export GZ_VERSION=harmonic
 
 export GZ_SIM_SYSTEM_PLUGIN_PATH=$HOME/ardupilot_gazebo/build:${GZ_SIM_SYSTEM_PLUGIN_PATH}
 
-export GZ_SIM_RESOURCE_PATH=$HOME/ardupilot_gazebo/models:$HOME/ardupilot_gazebo/worlds:$HOME/bluerov2_gz/models:$HOME/bluerov2_gz/worlds:${GZ_SIM_RESOURCE_PATH}
+export GZ_SIM_RESOURCE_PATH=$HOME/ardupilot_gazebo/models:$HOME/ardupilot_gazebo/worlds:$HOME/supri_gz/models:$HOME/supri_gz/worlds:${GZ_SIM_RESOURCE_PATH}
 
-export PATH=$PATH:$HOME/Ardupilot-SUPRI/Tools/autotest
+export PATH=$PATH:$HOME/Ardusupri/Tools/autotest
 ```
 
 Add the following aliases:
 
 ```bash
-alias ireng_gz='cd ~/bluerov2_gz/worlds && gz sim -v4 -r bluerov2_underwater.world'
+alias ireng_gz='cd ~/supri_gz/worlds && gz sim -v4 -r bluerov2_underwater.world'
 
-alias ireng_sitl='cd ~/Ardupilot-SUPRI && source ~/Ardupilot-SUPRI/sitl_venv/bin/activate && python ~/Ardupilot-SUPRI/Tools/autotest/sim_vehicle.py -v ArduSub -f JSON -L RATBeach --out=udp:127.0.0.1:14550'
+alias ireng_sitl='cd ~/Ardusupri && source ~/Ardusupri/sitl_venv/bin/activate && python ~/Ardusupri/Tools/autotest/sim_vehicle.py -v ArduSub -f JSON -L RATBeach --out=udp:127.0.0.1:14550'
 ```
 
 Add the following function to run the complete simulation:
@@ -100,7 +100,7 @@ Add the following function to run the complete simulation:
 ireng_sim() {
     echo "[SYSTEM] Starting Gazebo ROV world..."
 
-    cd ~/bluerov2_gz/worlds || return 1
+    cd ~/supri_gz/worlds || return 1
 
     gz sim -v4 -r bluerov2_underwater.world &
     GZ_PID=$!
@@ -115,10 +115,10 @@ ireng_sim() {
 
     echo "[SYSTEM] Starting ArduSub SITL..."
 
-    cd ~/Ardupilot-SUPRI/ArduSub || return 1
-    source ~/Ardupilot-SUPRI/sitl_venv/bin/activate
+    cd ~/Ardusupri/ArduSub || return 1
+    source ~/Ardusupri/sitl_venv/bin/activate
 
-    python ~/Ardupilot-SUPRI/Tools/autotest/sim_vehicle.py \
+    python ~/Ardusupri/Tools/autotest/sim_vehicle.py \
         -v ArduSub \
         -f JSON \
         -L RATBeach \
