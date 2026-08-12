@@ -12,11 +12,10 @@ This setup is intended to run on **WSL2/Ubuntu**. For other OS/environment, adju
 - Gazebo Harmonic
 - ArduPilot
 - Python 3
-- Git
 - CMake
 - GCC/G++
 - `ardupilot_gazebo`
-- ArduSub
+- `ArduSupri`
 
 ## 1. Install WSL2 and Ubuntu
 
