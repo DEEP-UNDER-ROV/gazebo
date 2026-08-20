@@ -3,6 +3,8 @@
 Gazebo Harmonic simulation environment for SUPRI using ArduSub. This simulation only combine from reference and just modified the vehicle/model (/models/udin_rov) and ardusub. For the original repository, check the `master` branch.
 
 This setup is intended to run on **WSL2/Ubuntu**. For other OS/environment, adjust by yourself (EMOT BATU 3 BIJI).
+<img width="1513" height="772" alt="Screenshot 2026-06-07 223811" src="https://github.com/user-attachments/assets/2fcd4252-9255-402e-b50b-29e396bb0fec" />
+<img width="278" height="227" alt="Screenshot 2026-06-20 170850" src="https://github.com/user-attachments/assets/7081917b-4fa4-4db6-9b2f-2588242a4183" />
 
 ## Requirements
 
